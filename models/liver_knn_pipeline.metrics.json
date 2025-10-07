@@ -1,0 +1,47 @@
+{
+  "best_params": {
+    "knn__metric": "manhattan",
+    "knn__n_neighbors": 13,
+    "knn__weights": "distance"
+  },
+  "roc_auc": 0.9983116538773473,
+  "accuracy": 0.9833849161101157,
+  "classification_report": {
+    "0": {
+      "precision": 0.9747271682940839,
+      "recall": 0.9669515669515669,
+      "f1-score": 0.9708237986270023,
+      "support": 1755.0
+    },
+    "1": {
+      "precision": 0.98681218735789,
+      "recall": 0.989963503649635,
+      "f1-score": 0.9883853336369848,
+      "support": 4384.0
+    },
+    "accuracy": 0.9833849161101157,
+    "macro avg": {
+      "precision": 0.9807696778259869,
+      "recall": 0.978457535300601,
+      "f1-score": 0.9796045661319935,
+      "support": 6139.0
+    },
+    "weighted avg": {
+      "precision": 0.9833573562034706,
+      "recall": 0.9833849161101157,
+      "f1-score": 0.983364891554802,
+      "support": 6139.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1697,
+      58
+    ],
+    [
+      44,
+      4340
+    ]
+  ],
+  "average_precision": 0.9991907429455665
+}

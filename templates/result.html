@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+  {% if error %}
+    <div class="card error">
+      <h2>⚠️ Error</h2>
+      <p>{{ error }}</p>
+      <a href="{{ url_for('index') }}" class="button">← Back</a>
+    </div>
+  {% else %}
+    <div class="card">
+      <h2>Prediction Result</h2>
+      <p class="lead"><strong>{{ label }}</strong></p>
+      <p>Model confidence (probability of liver disease): <strong>{{ proba }}</strong></p>
+      <details>
+        <summary>Show input details</summary>
+        <pre>{{ details | tojson(indent=2) }}</pre>
+      </details>
+      <a href="{{ url_for('index') }}" class="button">← Try another</a>
+    </div>
+  {% endif %}
+{% endblock %}
